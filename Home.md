@@ -13,7 +13,7 @@ Welcome to the OblivionControllerCompatibility wiki!
 
 # Contributing
 I'm welcoming to anyone who would like to contribute. I'm by no means an expert in XML and there's a lot of files to keep track of and lots of custom UI systems in Oblivion that could be integrated. If you would like to contribute, add or fork this repository, make whatever changes you would like, and send a pull request.
-If you would like to be an official contributor, send me an [e-mail](engineer.nblair@gmail.com)
+If you would like to be an official contributor, send me an e-mail: engineer.nblair@gmail.com
 
 # Technical Information and Background
 I've written up a pretty expansive article on this mod's page at the Oblivion Nexus [here](http://www.nexusmods.com/oblivion/articles/44197/?). Check it out if you'd like to know more about how Oblivion works with controller interaction for UI.
