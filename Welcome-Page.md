@@ -1,4 +1,3 @@
-Welcome to the OblivionControllerCompatibility wiki!
 
 # Status
 - Currently rebuilding all of the xml files for vanilla Oblivion, DarN's UI, and dark DarN's UI.
