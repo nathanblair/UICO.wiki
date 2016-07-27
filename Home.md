@@ -3,10 +3,9 @@ Welcome to the OblivionControllerCompatibility wiki!
 # Status
 - Currently rebuilding all of the xml files for vanilla Oblivion, DarN's UI, and dark DarN's UI.
 
-
 # Todo
 - Finish rebuilding all of the xml files for each UI
-- Create a FOMOD installer to simplify install/uninstall process
+- ~~Create a FOMOD installer to simplify install/uninstall process~~
 - Have FOMOD installer also handle if the user has installed the classic inventory or alternate level-up menu from the DarN custom UI
 
 # Install
