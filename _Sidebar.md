@@ -1,3 +1,4 @@
+# Quick Links
 [Download the mod here](https://github.com/nathanblair/OblivionControllerCompatibility/releases)
 
 [Instructions for installing here](https://github.com/nathanblair/OblivionControllerCompatibility/wiki/Instructions)
