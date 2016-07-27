@@ -1,6 +1,11 @@
 
 # Status
-- Currently rebuilding all of the xml files for vanilla Oblivion, DarN's UI, and dark DarN's UI.
+**New Paradigm!**
+
+Attempting to build this project with every UI file already included and going back and forth testing between each UI...its not efficient at all. Instead, the new paradigm will be having all of the UI's installed on my local Oblivion (vanilla, base DarN, dark DarN) and not fussing with the raw files used for these installations.
+
+Instead, the approach will change to having a full copy of each of the custom UI's (and vanilla from a .bsa extraction) and editing the manually-downloaded files and including them whenever it is deemed that something needs included.
+- Setting up installer for handling modular installation of individual UI menu elements
 
 # Todo
 - Finish rebuilding all of the xml files for each UI
