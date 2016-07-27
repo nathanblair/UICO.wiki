@@ -1,4 +1,4 @@
-# Install
+# Installation
 ## From Oblivion Nexus
 - TODO
 
@@ -10,3 +10,9 @@
 5. Select the UI option that you use from the list (Vanilla, base DarN, dark DarN) and click 'Install'
 6. After the FOMOD handles the extraction, you may verify the appropriate files are overwritten if your mod manager allows you, but just make sure the files from this mod are loaded or installed after installing any custom UI.
 7. Launch the game and enjoy!
+
+# Setting Up
+- TODO
+
+# Usage
+- TODO
