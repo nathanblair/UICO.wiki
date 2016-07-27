@@ -7,6 +7,7 @@ Welcome to the OblivionControllerCompatibility wiki!
 # Todo
 - Finish rebuilding all of the xml files for each UI
 - Create a FOMOD installer to simplify install/uninstall process
+- Have FOMOD installer also handle if the user has installed the classic inventory or alternate level-up menu from the DarN custom UI
 
 # Install
 [See the mod page at the Oblivion Nexus](http://www.nexusmods.com/oblivion/mods/46292/?)
