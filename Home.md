@@ -9,7 +9,8 @@ Welcome to the OblivionControllerCompatibility wiki!
 - Have FOMOD installer also handle if the user has installed the classic inventory or alternate level-up menu from the DarN custom UI
 
 # Install
-[See the mod page at the Oblivion Nexus](http://www.nexusmods.com/oblivion/mods/46292/?)
+- [See the mod page at the Oblivion Nexus](http://www.nexusmods.com/oblivion/mods/46292/?)
+- [Or go to the installation page here on GitHub](https://github.com/nathanblair/OblivionControllerCompatibility/wiki/Instructions)
 
 # Contributing
 I'm welcoming to anyone who would like to contribute. I'm by no means an expert in XML and there's a lot of files to keep track of and lots of custom UI systems in Oblivion that could be integrated. If you would like to contribute, add or fork this repository, make whatever changes you would like, and send a pull request.
