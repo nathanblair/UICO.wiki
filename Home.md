@@ -18,3 +18,5 @@ If you would like to be an official contributor, send me an e-mail: engineer.nbl
 
 # Technical Information and Background
 I've written up a pretty expansive article on this mod's page at the Oblivion Nexus [here](http://www.nexusmods.com/oblivion/articles/44197/?). Check it out if you'd like to know more about how Oblivion works with controller interaction for UI.
+
+For a good resource on Oblivion controls and shortcuts for the keyboard, see my favorite source for all things Elder Scrolls: [The Unofficial Elder Scrolls Pages](http://en.uesp.net/wiki/Main_Page). The article on the Oblivion controls is [here](http://www.uesp.net/wiki/Oblivion:Controls).
