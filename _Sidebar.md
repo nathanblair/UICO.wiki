@@ -1,7 +1,7 @@
 # Quick Links
 [Download the mod here](https://github.com/nathanblair/OblivionControllerCompatibility/releases)
 
-[Instructions for installing and using here](https://github.com/nathanblair/OblivionControllerCompatibility/wiki/Instructions)
+[Instructions for installing and using here](https://github.com/nathanblair/UICO/wiki/Instructions-and-Use)
 
 [This Project at Oblivion Nexus](http://www.nexusmods.com/oblivion/mods/46292/?)
 
