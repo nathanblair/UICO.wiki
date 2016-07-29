@@ -7,7 +7,7 @@ Instead, the approach will change to having a full copy of each of the custom UI
 - With a working release out, its now time to delve into each different UI and their branches and continue editing the xml files to be more controller-friendly and spatially intuitive
 
 # Priority List
-1. Dialog Menu: tapping the [Up] arrow key selects whatever the current option is; this leads to a lot of accidental selections and needs to be fixed before the next release
+1. ~~Dialog Menu: tapping the [Up] arrow key selects whatever the current option is; this leads to a lot of accidental selections and needs to be fixed before the next release~~
 2. System Menus: wrap up the system menus just so they can get knocked out early; they're simple and quick to edit and the sooner they're done, the more fleshed out this project will be
 3. Container Menu: Needs to follow the same protocol as the Inventory Menu, but care needs to be taken in how to handle navigating to buttons like 'Haggle', 'Take All', and 'Exit'. In all likelihood, 'Exit' will be ignored because exiting a container menu only requires pressing the [Tab] key
 4. Barter/Sleep/Wait Menus: these menus are simple to adjust and are used often so their lack of being optimized is felt all the time
