@@ -5,10 +5,6 @@ Requirement on the use of arrow keys is born out of the nature and necessity inh
 
 The menus adjusted will be listed on this GitHub where there is a page dedicated to each UI system: vanilla, Dark DarN, and Base DarN. The files that have been completed there are listed in bold-typeface. Care has been taken to make sure only menus that are meant for interaction are adjusted. As such, there will be no adjustments to HUD-interfaces so that users can use mods like HUD Status Bars with maximum compatibility. In addition, an agnostic approach is taken as to where specific arrow keys are mapped, as the user should be able to define such mappings themselves in whatever controller profiling scheme they use.
 
-# Install
-- [See the mod page at the Oblivion Nexus](http://www.nexusmods.com/oblivion/mods/46292/?)
-- [Or go to the installation page here on GitHub](https://github.com/nathanblair/OblivionControllerCompatibility/wiki/Instructions)
-
 # Contributing
 I'm welcoming to anyone who would like to contribute. I'm by no means an expert in XML and there's a lot of files to keep track of and lots of custom UI systems in Oblivion that could be integrated. If you would like to contribute, add or fork this repository, make whatever changes you would like, and send a pull request.
 If you would like to be an official contributor, send me an e-mail: engineer.nblair@gmail.com
