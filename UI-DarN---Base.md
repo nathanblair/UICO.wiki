@@ -26,7 +26,7 @@ Files that are emphasized/in bold have been incorporated
 - Sigil Stone (sigilstone.xml)
 - Enchantment Setting (enchantmentsetting_menu.xml)
 - Message (**message_menu.xml**)
-- Player Stats/Skills (stats_menu.xml)
+- Player Stats/Skills (**stats_menu.xml**)
 
 # Optional Files/Menus Needed
 - ~~Classic Inventory~~
