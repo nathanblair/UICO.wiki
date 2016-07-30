@@ -8,7 +8,7 @@ Files that are emphasized/in bold have been incorporated
 - Inventory (**inventory_menu.xml**) __NOTE: Includes new and classic inventory options__
 - Dialog (**dialog_menu.xml**)
 - Spell Purchasing (spell_purchase.xml)
-- Container (container_menu.xml)
+- Container (**container_menu.xml**)
 - Repair (repair_menu.xml)
 - Alchemy (alchemy_menu.xml)
 - Persuasion (persuasion_menu.xml)
