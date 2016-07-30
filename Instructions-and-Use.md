@@ -31,9 +31,13 @@
 - Do not attempt to use the mouse while navigating with the arrow keys - you will lose your place in whatever menu you're at and may end up selecting something you didn't mean to! Which is to say: keep your hand off the right joystick if you're using a controller (and if you map the mouse to the right joystick) or move your right hand from your mouse to the arrow keys on the keyboard so you don't accidentally scoot your mouse!
 - The design philosophy tries to ensure spatial intuition when it comes to navigation of the UI - if the button to activate is to the right of the current active button then press the right-arrow key to get there, etc.
 
-### Inventory/Containers
+### Inventory
 - **Dropping**: In the inventory screen, navigate to an item (by using the arrow keys) and drop it by holding down [Shift] and pressing the [Enter] key.
+
+### Containers/Buying
 - **Switching Containers**: Switch between containers using the [Shift] key and then press the direction of the container desired using the respective arrow key.
+- **Haggle/Take All**: The 'Haggle' and 'Take All' buttons have been set as default when the menu is opened as well as having been moved to the right and left of the 'Exit' button, respectively. Otherwise they are accessed by navigating to the bottom of the container list to the 'Exit' button, and pressing the [Left] or [Right] arrow key.
+- **Small bug**: There is a small bug when it comes to highlighting the buttons when the active navigation element is actually the container list. I'm looking into it but I suspect this is something that can't be fixed. You'll just have to pay close attention to what your active element actually is.
 
 ### Saving/Loading/Deleting
 - **Delete Saves**: Delete saves by navigating to their slot and holding [Shift] and pressing the [Enter] key.
