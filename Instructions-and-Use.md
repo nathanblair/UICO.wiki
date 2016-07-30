@@ -38,6 +38,7 @@
 - **Switching Containers**: Switch between containers using the [Shift] key and then press the direction of the container desired using the respective arrow key.
 - **Haggle/Take All**: The 'Haggle' and 'Take All' buttons have been set as default when the menu is opened as well as having been moved to the right and left of the 'Exit' button, respectively. Otherwise they are accessed by navigating to the bottom of the container list to the 'Exit' button, and pressing the [Left] or [Right] arrow key.
 - **Small bug**: There is a small bug when it comes to highlighting the buttons when the active navigation element is actually the container list. I'm looking into it but I suspect this is something that can't be fixed. You'll just have to pay close attention to what your active element actually is.
+- **Quick Exit**: The default controls in Oblivion allow quickly exiting the Container Menu by pressing the [Tab] key; you don't need to navigate to the 'Exit' button to exit the menu every time.
 
 ### Saving/Loading/Deleting
 - **Delete Saves**: Delete saves by navigating to their slot and holding [Shift] and pressing the [Enter] key.
