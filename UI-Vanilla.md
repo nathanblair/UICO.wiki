@@ -10,6 +10,7 @@
 - Video Menu (**video_menu.xml**)
 - Dialog Menu (**dialog_menu.xml**)
 - Chargen Menus (**skills_menu.xml**, **class_menu.xml**)
+- Container Menu (**container_menu.xml**)
 
 # Interactive Menus Not Needed
 - Main Menu (**main_menu.xml**)
