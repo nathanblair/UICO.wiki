@@ -11,9 +11,13 @@
 - Dialog Menu (**dialog_menu.xml**)
 
 # Interactive Menus Not Needed
-- Levelup Menu
-- Race/Sex/Character Customization Menus
-- Message Menu
-- Main Menu
-- Inventory
-- Quest Added
+- Main Menu (**main_menu.xml**)
+- Levelup Menu (**levelup_menu.xml**)
+- Message Menu (**message_menu.xml**)
+- Race/Sex/Character Customization Menus (**race_sex_menu.xml**)
+- Player Magic Menu (**magic_menu.xml**)
+- Options Menu (**options_menu.xml**)
+- Skill Perk (**skill_perk.xml**)
+- Inventory (**inventory_menu.xml**)
+- Quest Added (**quest_added.xml**)
+- Player Skills/Stats Menu (**stats_menu.xml**)
