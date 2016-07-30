@@ -21,7 +21,7 @@ Files that are emphasized/in bold have been incorporated
 - Quest Added (**quest_added.xml**) __NOTE: Includes option to hide Quest Added Popup__
 - Barter (negotiate_menu.xml, quantity_menu.xml)
 - Sleep/Wait (sleep_wait_menu.xml)
-- Character Generation (class_menu.xml, skills_menu.xml, birthsign_menu.xml)
+- Character Generation (**class_menu.xml**, **skills_menu.xml**)
 - Text Edit (texteditmenu.xml)
 - Sigil Stone (sigilstone.xml)
 - Enchantment Setting (enchantmentsetting_menu.xml)
