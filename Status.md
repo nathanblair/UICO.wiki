@@ -14,7 +14,7 @@ Instead, the approach will change to having a full copy of each of the custom UI
 5. Barter/Sleep/Wait Menus: these menus are simple to adjust and are used often so their lack of being optimized is felt all the time
 6. Persuasion Menu: this menu is relatively simple to understand and apply a spatially intuitive navigation to. It may also warrant implementing a 1-button-press method to quickly use options like "Bribe" and "Exit"
 7. Book/Scroll Menus: relatively easy to optimize and very nice to have as these menus are utilized often
-8. Character Generation Menus: easy to optimize and test to make sure they are intuitive to navigate
+8. ~~Character Generation Menus: easy to optimize and test to make sure they are intuitive to navigate~~
 9. Repair Menu: Utilized often and relatively easy to optimize
 10. TODO
 
