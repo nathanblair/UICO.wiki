@@ -21,12 +21,12 @@ Files that are emphasized/in bold have been incorporated
 - Quest Added (**quest_added.xml**) __NOTE: Includes option to hide Quest Added Popup__
 - Barter (negotiate_menu.xml, quantity_menu.xml)
 - Sleep/Wait (sleep_wait_menu.xml)
-- Character Generation (class_menu.xml, skills_menu.xml)
+- Character Generation (class_menu.xml, skills_menu.xml, birthsign_menu.xml)
 - Text Edit (texteditmenu.xml)
 - Sigil Stone (sigilstone.xml)
-- Skill Perk (skillperk.xml)
 - Enchantment Setting (enchantmentsetting_menu.xml)
 - Message (**message_menu.xml**)
+- Player Stats/Skills (stats_menu.xml)
 
 # Optional Files/Menus Needed
 - ~~Classic Inventory~~
@@ -35,6 +35,7 @@ Files that are emphasized/in bold have been incorporated
 
 # Interactive Menus Not Needed
 - Levelup Menu
-- Race/Sex/Character Customization Menus
-- Player Magic Menu
-- Options Menu
+- Race/Sex/Character Customization Menus (**race_sex_menu.xml**)
+- Player Magic Menu (**magic_menu.xml**)
+- Options Menu (**options_menu.xml**)
+- Skill Perk (**skill_perk.xml**)
