@@ -34,5 +34,9 @@ Files that are emphasized/in bold have been incorporated
 
 # Optional Files/Menus Needed
 - ~~Classic Inventory~~
-- ~~Alternate Levelup Menu~~
+- ~~Alternate Levelup Menu~~ Alternate and Regular Levelup menus operate as expected and an adjustment to the menu was deemed not necessary
 - ~~Show/Hidden Quest Added Popup~~
+
+# Interactive Menus Not Needed
+- Levelup Menu
+- Race/Sex/Character Customization Menus
