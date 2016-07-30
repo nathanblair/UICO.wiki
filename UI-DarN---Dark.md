@@ -34,7 +34,7 @@ Files that are emphasized/in bold have been incorporated
 - ~~Show/Hidden Quest Added Popup~~
 
 # Interactive Menus Not Needed
-- Levelup Menu
+- Levelup Menu (**levelup_menu.xml**)
 - Race/Sex/Character Customization Menus (**race_sex_menu.xml**)
 - Player Magic Menu (**magic_menu.xml**)
 - Options Menu (**options_menu.xml**)
