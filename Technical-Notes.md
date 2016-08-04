@@ -1,0 +1,2 @@
+## Element Tags
+<repeathorizontal> and <repeatvertical> appear to have no effect; the repeat feature works on the quantity sliders and the various options sliders, but the feature seems to work even with the <repeat> tags set to true, false, and commented out completely.
