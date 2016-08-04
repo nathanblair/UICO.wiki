@@ -11,6 +11,9 @@
 - Dialog Menu (**dialog_menu.xml**)
 - Chargen Menus (**skills_menu.xml**, **class_menu.xml**)
 - Container Menu (**container_menu.xml**)
+- Negotiate/Barter Menu (**negotiate_menu.xml**)
+- Quantity Menu (**quantity_menu.xml**)
+- Sleep/Wait Menu (**sleep_wait_menu.xml**)
 
 # Interactive Menus Not Needed
 - Main Menu (**main_menu.xml**)
