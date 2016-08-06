@@ -1,5 +1,5 @@
 # Priority List
-1. Book/Scroll Menus: relatively easy to optimize and very nice to have as these menus are utilized often
+1. ~~Book/Scroll Menus: relatively easy to optimize and very nice to have as these menus are utilized often~~
 2. Repair/Recharge Menu: Utilized often and relatively easy to optimize
 3. Spell Purchase
 4. Spellmaking/Enchantment/Enchantment Setting
