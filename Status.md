@@ -12,7 +12,7 @@ Instead, the approach will change to having a full copy of each of the custom UI
 3. ~~Player Skills/Stats Menu: The menu in the Journal/Skills/Map system; by default for the DarN UI the navigation is limited to accessing the top-most skill and the bottom-most skill. Needs to be fixed so players can view specific information about each skill.~~
 4. ~~Container Menu: Needs to follow the same protocol as the Inventory Menu, but care needs to be taken in how to handle navigating to buttons like 'Haggle', 'Take All', and 'Exit'. In all likelihood, 'Exit' will be ignored because exiting a container menu only requires pressing the [Tab] key~~
 5. ~~Barter/Sleep/Wait Menus: these menus are simple to adjust and are used often so their lack of being optimized is felt all the time~~
-6. Persuasion Menu: this menu is relatively simple to understand and apply a spatially intuitive navigation to. It may also warrant implementing a 1-button-press method to quickly use options like "Bribe" and "Exit"
+6. ~~Persuasion Menu: this menu is relatively simple to understand and apply a spatially intuitive navigation to. It may also warrant implementing a 1-button-press method to quickly use options like "Bribe" and "Exit"~~
 7. Book/Scroll Menus: relatively easy to optimize and very nice to have as these menus are utilized often
 8. ~~Character Generation Menus: easy to optimize and test to make sure they are intuitive to navigate~~
 9. Repair Menu: Utilized often and relatively easy to optimize
