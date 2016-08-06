@@ -14,6 +14,8 @@ Instead, the approach will change to having a full copy of each of the custom UI
 5. Alchemy/Ingredient Select
 6. Sigil Stone
 7. Text Edit
+8. Lockpick
+9. Training
 
 # Project-Level Todo
 - Finish rebuilding all of the xml files for each UI
