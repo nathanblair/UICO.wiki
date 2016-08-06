@@ -25,7 +25,7 @@ Files that are emphasized/in bold have been incorporated
 - Character Generation (**class_menu.xml**, **skills_menu.xml**)
 - Text Edit (texteditmenu.xml)
 - Sigil Stone (sigilstone.xml)
-- Book/Scroll (book_menu.xml)
+- Book/Scroll (**book_menu.xml**)
 - Enchantment Setting (enchantmentsetting_menu.xml)
 - Message (**message_menu.xml**)
 - Player Stats/Skills (**stats_menu.xml**)
