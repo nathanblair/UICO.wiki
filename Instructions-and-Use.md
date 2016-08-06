@@ -54,3 +54,9 @@
 ### Persuasion
 - **Quick-Select Options**: Quickly select persuasion options like "Rotate", "Done", and "Bribe" by using the corresponding arrow key direction of the respective position of the option you want to use. e.g. the "Bribe" option is situated in the utmost location - to quickly use it just press the [Up] arrow key.
 - **Persuading**: Using the persuasion wheel works the same way as it does in vanilla Oblivion; use the mouse to set the cursor in 'Coerce', 'Joke', etc. and then click to register that block.
+
+## Building From Source
+- There really isn't anything to "build" but forking the repository as a means to maintain the most up-to-date features allows for easy packaging of the mod for install via a mod manager.
+- To pacakage the relevant files in the forked repository, there is a zipfiles.bat file located in the project directory. Running this batch script requires 7-zip and you may have to point it to the correct directory of your 7-zip if its outside Program Files (x86) directory.
+- Run the batch file to archive all of the relevant folders and files necessary for a FOMOD install.
+- Once the archive file is prepared the install procedure can proceed as outlined in the Install directions above.
