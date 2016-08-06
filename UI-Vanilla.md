@@ -15,6 +15,7 @@
 - Quantity Menu (**quantity_menu.xml**)
 - Sleep/Wait Menu (**sleep_wait_menu.xml**)
 - Persuasion Menu (**persuasion_menu.xml**)
+- Book/Scroll Menu (**book_menu.xml**)
 
 # Interactive Menus Not Needed
 - Main Menu (**main_menu.xml**)
