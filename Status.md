@@ -13,3 +13,6 @@
 - Finish rebuilding all of the xml files for each UI
 - Include pictures of menus in FOMOD installer
 - Implement modular Vanilla install of specific xml files
+
+# Completed Menus
+### See the specific UI page for a list of all menus and the menus currently completed
