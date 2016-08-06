@@ -8,7 +8,7 @@ Instead, the approach will change to having a full copy of each of the custom UI
 
 # Priority List
 1. Book/Scroll Menus: relatively easy to optimize and very nice to have as these menus are utilized often
-2. Repair Menu: Utilized often and relatively easy to optimize
+2. Repair/Recharge Menu: Utilized often and relatively easy to optimize
 3. Spell Purchase
 4. Spellmaking/Enchantment/Enchantment Setting
 5. Alchemy/Ingredient Select
@@ -17,8 +17,5 @@ Instead, the approach will change to having a full copy of each of the custom UI
 
 # Project-Level Todo
 - Finish rebuilding all of the xml files for each UI
-- ~~Create a FOMOD installer to simplify install/uninstall process~~
-- ~~Have FOMOD installer also handle if the user has installed the classic inventory or alternate level-up menu from the DarN custom UI~~
-- ~~Break down FOMOD installer options into panels for each different menu type~~
 - Include pictures of menus in FOMOD installer
 - Implement modular Vanilla install of specific xml files
