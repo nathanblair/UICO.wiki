@@ -50,3 +50,7 @@
 - **Navigate Dialog Options**: Navigate the dialog options using the arrow keys ([Up] and [Down] arrows).
 - **Navigate Dialog Buttons**: Access the Dialog Buttons by navigating to the end of the dialog options and pressing the [Down] arrow key - this will navigate to the 'Persuasion' Dialog Button. From here, use the [Left] and [Right] arrow key to scroll through the buttons available.
 - **Quick Dialog Exit**: Quickly navigate to the 'Quit' dialog button from any dialog option by pressing the [Right] arrow key
+
+### Persuasion
+- **Quick-Select Options**: Quickly select persuasion options like "Rotate", "Done", and "Bribe" by using the corresponding arrow key direction of the respective position of the option you want to use. e.g. the "Bribe" option is situated in the utmost location - to quickly use it just press the [Up] arrow key.
+- **Persuading**: Using the persuasion wheel works the same way as it does in vanilla Oblivion; use the mouse to set the cursor in 'Coerce', 'Joke', etc. and then click to register that block.
