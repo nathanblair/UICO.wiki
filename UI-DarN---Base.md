@@ -11,6 +11,7 @@ Files that are emphasized/in bold have been incorporated
 - Container (**container_menu.xml**)
 - Repair (repair_menu.xml)
 - Alchemy (alchemy_menu.xml)
+- Ingredient Select (ingredient_select_menu.xml)
 - Persuasion (**persuasion_menu.xml**)
 - Lockpick (lockpick_menu.xml)
 - Recharge (recharge_menu.xml)
