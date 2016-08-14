@@ -15,7 +15,7 @@ Files that are emphasized/in bold have been incorporated
 - Persuasion (**persuasion_menu.xml**)
 - Lockpick (lockpick_menu.xml)
 - Recharge (recharge_menu.xml)
-- Training (training_menu.xml)
+- Training (**training_menu.xml**)
 - Spellmaking (spellmaking_menu.xml)
 - Enchantment (enchantment_menu.xml)
 - System Menus (**audio_menu.xml**, controls_menu.xml, **gameplay_menu.xml**, **load_menu.xml**, **main_menu.xml**, **pause_menu.xml**, **save_menu.xml**, **video_menu.xml**)
