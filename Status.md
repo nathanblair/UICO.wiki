@@ -15,4 +15,4 @@
 - Implement modular Vanilla install of specific xml files
 
 # Completed Menus
-### See the specific UI page for a list of all menus and the menus currently completed
+### See the specific UI page under the 'Pages' dropdown (above the 'Quicklinks' sidebar) for a list of all menus and the menus currently completed
