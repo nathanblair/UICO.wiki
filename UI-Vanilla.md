@@ -17,6 +17,8 @@
 - Persuasion Menu (**persuasion_menu.xml**)
 - Book/Scroll Menu (**book_menu.xml**)
 - Training Menu (**training_menu.xml**)
+- Recharge Menu (**recharge_menu.xml**)
+- Repair Menu (**repair_menu.xml**)
 
 # Interactive Menus Not Needed
 - Main Menu (**main_menu.xml**)
