@@ -7,7 +7,7 @@ Files that are emphasized/in bold have been incorporated
 **Note: This is a preliminary list of what is expected to be altered, not necessarily a final design. Some of these may get included, some may not, and others may be added!**
 - Inventory (**inventory_menu.xml**) __NOTE: Includes new and classic inventory options__
 - Dialog (**dialog_menu.xml**)
-- Spell Purchasing (spell_purchase.xml)
+- Spell Purchasing (**spell_purchase.xml**)
 - Container (**container_menu.xml**)
 - Repair (**repair_menu.xml**)
 - Alchemy (alchemy_menu.xml)
