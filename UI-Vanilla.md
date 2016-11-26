@@ -19,6 +19,7 @@
 - Training Menu (**training_menu.xml**)
 - Recharge Menu (**recharge_menu.xml**)
 - Repair Menu (**repair_menu.xml**)
+- Spell Purchasing Menu (**spell_purchase.xml**)
 
 # Interactive Menus Not Needed
 - Main Menu (**main_menu.xml**)
