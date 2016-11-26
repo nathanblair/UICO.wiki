@@ -23,7 +23,6 @@ Files that are emphasized/in bold have been incorporated
 - Barter (**negotiate_menu.xml**, **quantity_menu.xml**)
 - Sleep/Wait (**sleep_wait_menu.xml**)
 - Character Generation (**class_menu.xml**, **skills_menu.xml**)
-- Text Edit (texteditmenu.xml)
 - Sigil Stone (sigilstone.xml)
 - Book/Scroll (**book_menu.xml**)
 - Enchantment Setting (enchantmentsetting_menu.xml)
@@ -41,3 +40,4 @@ Files that are emphasized/in bold have been incorporated
 - Player Magic Menu (**magic_menu.xml**)
 - Options Menu (**options_menu.xml**)
 - Skill Perk (**skill_perk.xml**)
+- Text Edit (**texteditmenu.xml**)
