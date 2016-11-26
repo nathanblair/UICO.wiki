@@ -2,12 +2,11 @@
 1. ~~Book/Scroll Menus: relatively easy to optimize and very nice to have as these menus are utilized often~~
 2. ~~Repair/Recharge Menu: Utilized often and relatively easy to optimize~~
 3. ~~Spell Purchase~~
-4. Text Edit
-5. Alchemy/Ingredient Select
-6. Sigil Stone
-7. Spellmaking/Enchantment/Enchantment Setting
-8. ~~Training~~
-9. Lockpick
+4. Alchemy/Ingredient Select
+5. Sigil Stone
+6. Spellmaking/Enchantment/Enchantment Setting
+7. ~~Training~~
+8. Lockpick
 
 # Project-Level Todo
 - Finish rebuilding all of the xml files for each UI
