@@ -32,3 +32,4 @@
 - Inventory (**inventory_menu.xml**)
 - Quest Added (**quest_added.xml**)
 - Player Skills/Stats Menu (**stats_menu.xml**)
+- Text Edit (**texteditmenu.xml**)
