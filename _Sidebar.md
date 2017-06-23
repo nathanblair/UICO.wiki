@@ -14,4 +14,4 @@
 ---
 ### Mod Author: Nathan Blair
 
-### Status: Active Development
+### Status: Supported - Inactive
