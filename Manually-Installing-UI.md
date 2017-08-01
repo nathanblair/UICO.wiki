@@ -11,6 +11,8 @@ There's nothing fancy about installing these guys. For Wrye Bash, if you're unfa
 For 7-zip, you can install this to whatever directory you would like. If you want to use the bat script contained in this mod (if you're going to clone this repo to make sure you have the bleeding-edge, possibly bugged version of this mod) then make sure 7-zip gets installed in Program Files (x86) or at least know how to edit batch files.
 
 ## The UI's
+Either download DarN Base UI or Dark DarN UI - but you will need exactly one of them. UICO only contains modifications to these files, not the entire mods themselves!
+
 ### DarN Base UI
 - [DarN Base UI](http://www.nexusmods.com/oblivion/mods/10763/?)
 Download DarN's base UI from the Nexus (link above). *Make sure to download the '7z Archive' version!*
