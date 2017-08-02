@@ -34,5 +34,4 @@ Checking this will prompt additional GUI pages that will walk you through choosi
 And with that, DarN UI or Dark DarN have been completely installed. You could go on your way right now without installing UICO and just have those entire UI mods installed and ready to use. Sweet, huh!?
 
 ### UICO
-- [UICO](http://www.nexusmods.com/oblivion/mods/46292/?)
-Download this mod from the Nexus page (unless you want to git clone it somewhere - this guide is not meant to be a guide to how to use git). There is only 1 version of this mod.
+For instructions on installing this mod see the Wiki page [here](https://github.com/nathanblair/UICO/wiki/Instructions-and-Use)
