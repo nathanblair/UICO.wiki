@@ -2,25 +2,13 @@
 ## From Oblivion Nexus
 - [See the mod page at the Oblivion Nexus](http://www.nexusmods.com/oblivion/mods/46292/?)
 
-## From GitHub
-*NOTE: Backup your Oblivion.ini and your Data/Menus directory if doing this manually or installing from a mod manager other than Mod Organizer*
-
-1. Download your preferred custom UI or stick with Vanilla UI
-2. Navigate to the Release page for this project [here](https://github.com/nathanblair/OblivionControllerCompatibility/releases)
-3. Most recent release should automatically be first (and only) release shown. Find the UICO.zip archive in the 'Downloads' section of that release and click it to queue the download
-4. Once it has downloaded, open up your mod manager and use the protocol for loading in an archive file and point it to the UICO.zip you just downloaded
-5. Have your mod manager start the installation process (this will likely be in the same step as the previous step). A FOMOD installer window should appear prompting you to select the UI option that you use.
-6. Select the UI option that you use from the list (Vanilla, base DarN, dark DarN) and click 'Install'
-7. After the FOMOD handles the extraction, you may verify the appropriate files are overwritten if your mod manager allows you, but just make sure the files from this mod are loaded or installed after installing any custom UI.
-8. Launch the game and enjoy!
-
 # Setting Up
 ### Controller Emulation Software
 - Use this in conjunction with an Xbox/XInput controller emulation program (this will be compatible with any application so long as you map the arrow keys to some easily accessible controller feature)
-- I use Pinnacle Gaming Profiler
+- I used to use Pinnacle Gaming Profiler but I've had great success recently with Steam's Controller Configuration 
 
 ### Button Mapping
-- **Navigation/Arrow Keys**: Map arrow keys to easily accessible controls on your controller. Recommended practice is to map them to the D-Pad but you may also assign them to the movement commands in Oblivion and then map the keys to the left joystick. This setup is most similar to the 360-style Oblivion controls but due to the nature of analog joysticks can make for unpredictable navigation. Henceforth, any reference to the arrow keys will imply the use of the corresponding mapped controls if using a controller.
+- **Navigation/Arrow Keys**: Map arrow keys to easily accessible controls on your controller. Recommended practice is to map them to the left joystick. This setup is most similar to the 360-style Oblivion controls but due to the nature of analog joysticks can make for unpredictable navigation. Henceforth, any reference to the arrow keys will imply the use of the corresponding mapped controls if using a controller.
 - **Grabbing/Shift**: Assign the [Left Shift] keyboard key to a controller button that is easy to access. It will be used a lot! Recommended practice is to set it as the Grab command in-game and map the grab command to the LB button on the Xbox controller - this is how it is on the 360 version as well. Henceforth, any reference to the [Shift] key will mean the [Left Shift] key and imply the use of the corresponding mapped control if using a controller.
 - **Selecting/Enter**: Assign the [Enter] keyboard key to your controller's "A" button or equivalent. It will be used to make selections, equip items, drop items, select menu options, etc. Henceforth, any reference to the [Enter] key will imply the use of the corresponding mapped control if using a controller.
 - **Menu/Tab**: Map the "Tab" key to the "B" button (or equivalent) on your controller. It will be used often for getting out of menus like the Container, Barter, etc., and will therefore be similar to the console version. Henceforth, any reference to the [Tab] key will imply the use of the corresponding mapped control if using a controller.
