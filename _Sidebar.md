@@ -1,6 +1,8 @@
 # Quick Links
 [Download the mod here](https://github.com/nathanblair/OblivionControllerCompatibility/releases)
 
+[Install DarN and Dark DarN UI](https://github.com/nathanblair/UICO/wiki/Installing-UI)
+
 [Instructions for installing and using here](https://github.com/nathanblair/UICO/wiki/Instructions-and-Use)
 
 [See the Status of development here](https://github.com/nathanblair/UICO/wiki/Status)
